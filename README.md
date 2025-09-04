@@ -14,7 +14,7 @@ You can **add**, **view**, **remove**, **search**, and **sort** games, while dat
 ## How to Run
 1. Clone the repo:
    ```bash
-   git clone https://github.com/yourusername/game-collection-manager.git
+   git clone https://github.com/Ekotsas/game-collection-manager.git
    cd game-collection-manager
 2. Run the script:
    python game_manager.py
